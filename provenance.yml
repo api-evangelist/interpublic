@@ -5,6 +5,15 @@ artifacts:
   authentication/interpublic-authentication.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-10.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   collections/interpublic-oembed-1-0-api.opencollection.json:
     method: derived
     evidence: openapi/interpublic-oembed-1-0-api
@@ -44,7 +53,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -110,6 +119,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/interpublic-lifecycle.yml:
     method: unknown
     evidence: no authorship recorded
@@ -131,9 +143,15 @@ artifacts:
   openapi/interpublic-wp-v2-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  overlays/interpublic-wp-abilities-v1-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
   overlays/interpublic-wp-rest-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/interpublic-wp-v2-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
   packages/interpublic-packages.yml:
     method: searched
     evidence: declared in the artifact
